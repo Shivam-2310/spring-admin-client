@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Application Restarting</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #ffffff; /* Light sea green */
+            color: #333;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .container {
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            max-width: 500px;
+            margin: 20px;
+        }
+        h1 {
+            color: #4a90e2;
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+        p {
+            color: #666;
+            font-size: 16px;
+        }
+        .icon {
+            font-size: 50px; /* Adjust size as needed */
+            color: #20B2AA; /* Light sea green */
+            margin-bottom: 20px;
+        }
+    </style>
+    <script>
+        // Function to close the window after a short delay
+        function closeWindow() {
+            setTimeout(() => {
+                window.close();
+            }, 2000); // Delay of 2 seconds before closing
+        }
+        window.onload = closeWindow;
+    </script>
+</head>
+<body>
+<div class="container">
+    <i class="fas fa-sync icon"></i> <!-- Font Awesome restart icon -->
+    <h1>Services Restarting...</h1>
+    <p>Your services are restarting. Please wait a moment.</p>
+</div>
+</body>
+</html>

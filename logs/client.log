@@ -1,0 +1,22 @@
+2024-08-12T11:19:21.749+05:30  INFO 4560 --- [SpringClientDemo] [main] c.d.S.SpringClientDemoApplicationTests   : Starting SpringClientDemoApplicationTests using Java 17.0.8 with PID 4560 (started by nshiv in C:\Users\nshiv\SpringClientDemo\SpringClientDemo)
+2024-08-12T11:19:21.749+05:30  INFO 4560 --- [SpringClientDemo] [main] c.d.S.SpringClientDemoApplicationTests   : No active profile set, falling back to 1 default profile: "default"
+2024-08-12T11:19:24.482+05:30  INFO 4560 --- [SpringClientDemo] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 10 endpoints beneath base path '/actuator'
+2024-08-12T11:19:24.579+05:30  INFO 4560 --- [SpringClientDemo] [main] c.d.S.SpringClientDemoApplicationTests   : Started SpringClientDemoApplicationTests in 3.336 seconds (process running for 4.703)
+2024-08-12T11:19:24.680+05:30 ERROR 4560 --- [SpringClientDemo] [registrationTask1] o.s.s.s.TaskUtils$LoggingErrorHandler    : Unexpected error occurred in scheduled task
+
+java.lang.IllegalStateException: couldn't determine local port. Please set spring.boot.admin.client.instance.service-base-url.
+	at de.codecentric.boot.admin.client.registration.DefaultApplicationFactory.getLocalServerPort(DefaultApplicationFactory.java:205) ~[spring-boot-admin-client-3.3.2.jar:3.3.2]
+	at de.codecentric.boot.admin.client.registration.DefaultApplicationFactory.getServiceBaseUrl(DefaultApplicationFactory.java:109) ~[spring-boot-admin-client-3.3.2.jar:3.3.2]
+	at de.codecentric.boot.admin.client.registration.ServletApplicationFactory.getServiceUrl(ServletApplicationFactory.java:62) ~[spring-boot-admin-client-3.3.2.jar:3.3.2]
+	at de.codecentric.boot.admin.client.registration.ServletApplicationFactory.getManagementBaseUrl(ServletApplicationFactory.java:77) ~[spring-boot-admin-client-3.3.2.jar:3.3.2]
+	at de.codecentric.boot.admin.client.registration.DefaultApplicationFactory.getHealthUrl(DefaultApplicationFactory.java:165) ~[spring-boot-admin-client-3.3.2.jar:3.3.2]
+	at de.codecentric.boot.admin.client.registration.DefaultApplicationFactory.createApplication(DefaultApplicationFactory.java:80) ~[spring-boot-admin-client-3.3.2.jar:3.3.2]
+	at de.codecentric.boot.admin.client.registration.DefaultApplicationRegistrator.register(DefaultApplicationRegistrator.java:56) ~[spring-boot-admin-client-3.3.2.jar:3.3.2]
+	at org.springframework.scheduling.support.DelegatingErrorHandlingRunnable.run(DelegatingErrorHandlingRunnable.java:54) ~[spring-context-6.1.8.jar:6.1.8]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.runAndReset(FutureTask.java:305) ~[na:na]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:305) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:833) ~[na:na]
+
